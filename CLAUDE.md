@@ -1,14 +1,16 @@
 # CLAUDE.md
 
-Guidance for Claude Code when working in this repository.
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project status
 
-This repository is a fresh project (only `README.md` exists so far). No stack,
-framework, or architecture has been chosen yet. When a task requires a
-technical decision that isn't covered below (framework, database, hosting,
-auth provider, etc.), ask the user rather than assuming — this file will be
-updated as those decisions are made.
+This repository has no code yet — it contains only `README.md` and this
+file. There is no build system, package manifest, lint config, or test
+suite to run. No stack, framework, or architecture has been chosen. When a
+task requires a technical decision not covered below (framework, database,
+hosting, auth provider, etc.), ask the user rather than assuming. Once real
+code and tooling exist, this file should be updated with the actual build/
+lint/test commands and the architecture that emerges.
 
 ## Product overview
 
